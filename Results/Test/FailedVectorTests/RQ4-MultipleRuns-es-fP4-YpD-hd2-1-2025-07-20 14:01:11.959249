@@ -1,0 +1,52 @@
+{
+    "background_knowledge_folder_name": "_sent_mail",
+    "best_fitness": 0.0018707500756925792,
+    "correctly_identified_queries": [
+        "w"
+    ],
+    "current_run": 1,
+    "dataset": "ENRON",
+    "deterministic_ikk": false,
+    "document_percentage": 1.0,
+    "endtime": "2025-07-20T14:01:12.084305",
+    "evaluations": 4002,
+    "gaussian_noise_constant": null,
+    "id": "RQ4-MultipleRuns-es-fP4-YpD-hd2",
+    "ip": "0.0.0.0",
+    "keyword_percentage": 1.0,
+    "num_keywords": 20,
+    "num_queries": 10,
+    "num_runs": 1,
+    "possible_score": [
+        "project",
+        "sent:",
+        "it.",
+        "find",
+        "@",
+        "america",
+        "mari",
+        "eric",
+        "c",
+        "susan"
+    ],
+    "query_distribution": "Zipfian",
+    "result_mapping": {
+        "@": "c",
+        "befor": "project",
+        "each": "peopl",
+        "houston": "susan",
+        "list": "find",
+        "mari": "it.",
+        "offic": "list",
+        "peopl": "jeff",
+        "project": "befor",
+        "w": "w"
+    },
+    "score": 0.1,
+    "server_knowledge_folder_name": "_sent_mail",
+    "sigma": 1.3176010978955045e-80,
+    "sim_metric_1": 1.0,
+    "sim_metric_2": 1.0,
+    "sim_metric_3": 1.0,
+    "starttime": "2025-07-20T14:01:11.959249"
+}

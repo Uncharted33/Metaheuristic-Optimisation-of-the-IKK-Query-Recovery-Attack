@@ -1,0 +1,45 @@
+{
+    "E_avg_accept": -8.600307953918278e-08,
+    "E_avg_all": 0.0005000717455449863,
+    "E_max": 0.0013699701319134987,
+    "E_min": -0.0013699701319134987,
+    "accepted_count": 8149,
+    "background_knowledge_folder_name": "_sent_mail",
+    "cooling_rate": 0.999,
+    "correctly_identified_queries": [
+        "c",
+        "project"
+    ],
+    "current_run": 1,
+    "current_temperature": 1.1709159842121194e-27,
+    "dataset": "ENRON",
+    "deterministic_ikk": false,
+    "document_percentage": 1.0,
+    "endtime": "2025-07-19T20:27:17.856615",
+    "gaussian_noise_constant": null,
+    "id": "RQ4-MultipleRuns-sa-gx7-Hyx-jAP",
+    "init_temperature": 1.0,
+    "ip": "0.0.0.0",
+    "keyword_percentage": 1.0,
+    "num_keywords": 5,
+    "num_queries": 2,
+    "num_runs": 1,
+    "possible_score": [
+        "project",
+        "c"
+    ],
+    "query_distribution": "Zipfian",
+    "reject_threshold": 50000,
+    "result_mapping": {
+        "c": "c",
+        "project": "project"
+    },
+    "score": 1.0,
+    "sequential_rejects": 50000,
+    "server_knowledge_folder_name": "_sent_mail",
+    "sim_metric_1": 1.0,
+    "sim_metric_2": 1.0,
+    "sim_metric_3": 1.0,
+    "starttime": "2025-07-19T20:16:30.670405",
+    "total_count": 61981
+}

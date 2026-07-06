@@ -1,0 +1,86 @@
+{
+    "background_knowledge_folder_name": "_sent_mail",
+    "best_distance": 0.0,
+    "correctly_identified_queries": [
+        "through",
+        "sure",
+        "@",
+        "project",
+        "offic"
+    ],
+    "current_run": 1,
+    "dataset": "ENRON",
+    "deterministic_ikk": false,
+    "distances": [
+        0.013040231258834505,
+        0.010716115274361894,
+        0.00409324989520069,
+        0.00409324989520069,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+    ],
+    "diversity": [
+        0.8,
+        0.82,
+        0.36,
+        0.33999999999999997,
+        0.13999999999999999,
+        0.24,
+        0.2,
+        0.16,
+        0.13999999999999999,
+        0.12
+    ],
+    "document_percentage": 1.0,
+    "endtime": "2026-04-10T00:48:43.831044",
+    "experimental_info": {
+        "GENS": 10,
+        "K": null,
+        "LAM": 100,
+        "MU": 10,
+        "MUTATION_RATE": 0.2,
+        "PLUS": true
+    },
+    "gaussian_noise_constant": null,
+    "gen_of_best": 4,
+    "global_diversity": [
+        0.9066666666666666
+    ],
+    "id": "RQ4-MultipleRuns-final-es-best-nCV-FIn-9Pw",
+    "ip": "0.0.0.0",
+    "keyword_percentage": 1.0,
+    "num_keywords": 10,
+    "num_queries": 5,
+    "num_runs": 1,
+    "possible_score": [
+        "sure",
+        "@",
+        "project",
+        "through",
+        "offic"
+    ],
+    "query_distribution": "Zipfian",
+    "result_mapping": {
+        "@": "@",
+        "offic": "offic",
+        "project": "project",
+        "sure": "sure",
+        "through": "through"
+    },
+    "score": 1.0,
+    "server_knowledge_folder_name": "_sent_mail",
+    "sim_metric_1": 1.0,
+    "sim_metric_2": 1.0,
+    "sim_metric_3": 1.0,
+    "stagnation_count": [
+        0,
+        1,
+        1,
+        2
+    ],
+    "starttime": "2026-04-10T00:48:43.807331"
+}
